@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>My Library</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- defer waits for the browser to build the HTML before running the script. -->
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <main class="library">
+        <header class="library-header">
+            <div>
+                <h1>My Library</h1>
+                <!-- role="status" lets assistive technology announce count changes. -->
+                <p id="book-count" role="status">0 books</p>
+            </div>
+
+            <button id="new-book" type="button">New Book</button>
+        </header>
+
+        <!-- JavaScript will display either this message or book cards. -->
+        <p id="empty-message">Your shelf is empty. Add a book to get started.</p>
+        <section id="shelf" class="shelf" aria-label="Books"></section>
+    </main>
+
+    <!-- A dialog stays closed until JavaScript calls showModal(). -->
+    <dialog id="book-dialog" aria-labelledby="dialog-title">
+        <form id="book-form">
+            <h2 id="dialog-title">Add a book</h2>
+
+            <!-- for and id connect the label. name is the key FormData reads.
+           The pattern requires at least one character other than whitespace. -->
+            <label for="title">Title</label>
+            <input id="title" name="title" type="text" pattern=".*\S.*" required autofocus>
+
+            <label for="author">Author</label>
+            <input id="author" name="author" type="text" pattern=".*\S.*" required>
+
+            <label for="pages">Pages</label>
+            <input id="pages" name="pages" type="number" min="1" step="1" required>
+
+            <label class="checkbox">
+                <input name="read" type="checkbox">
+                I’ve read this book
+            </label>
+
+            <div class="actions">
+                <!-- A regular button lets Cancel close the dialog without submitting. -->
+                <button id="cancel-book" type="button" class="secondary">Cancel</button>
+                <button type="submit">Add Book</button>
+            </div>
+        </form>
+    </dialog>
+
+    <!-- Make one copy of this card for each Book object in the array. -->
+    <template id="book-card">
+        <article class="book">
+            <h2 data-title></h2>
+            <p data-author></p>
+            <p data-pages></p>
+            <p class="read-status" data-status></p>
+
+            <!-- data-action tells JavaScript which operation this button represents. -->
+            <div class="actions">
+                <button type="button" class="secondary" data-action="toggle"></button>
+                <button type="button" class="secondary" data-action="remove">Remove</button>
+            </div>
+        </article>
+    </template>
+</body>
+
+</html>
