@@ -30,7 +30,8 @@
 
     <!-- A dialog stays closed until JavaScript calls showModal(). -->
     <dialog id="book-dialog" aria-labelledby="dialog-title">
-        <form id="book-form">
+        <!-- Let JavaScript set the custom wording before asking the browser to check. -->
+        <form id="book-form" novalidate>
             <h2 id="dialog-title">Add a book</h2>
 
             <!-- for and id connect the label. name is the key FormData reads.
