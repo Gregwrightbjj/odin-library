@@ -14,12 +14,15 @@ A browser bookshelf built for [The Odin Project’s Library assignment](https://
 In WSL, from the folder that contains this project’s `index.html`, run the following command.
 
 ```bash
-# Serve this folder over localhost, which the browser treats as a secure context.
-# Library uses crypto.randomUUID() to give each book a unique ID.
+# Start a local server. Expect the terminal to report that it is serving
+# on port 8000. The server gives the browser a localhost address so
+# crypto.randomUUID() can give each book a unique ID.
 python3 -m http.server 8000
 ```
 
 Keep that terminal open and visit [localhost:8000](http://localhost:8000/). Press **Ctrl+C** in the terminal to stop the server. Refreshing resets the shelf to its sample books.
+
+Expect the sample books and a **New Book** button. Click it, enter a title, author, and positive page count, and submit. You should see one new card. If you refresh and the new card disappears, the shelf has reset its in-memory list. In-memory means JavaScript holds the list for the current page session.
 
 ## Try two books with the same title
 
