@@ -2,6 +2,10 @@
 
 A browser bookshelf built for [The Odin Project’s Library assignment](https://www.theodinproject.com/lessons/node-path-javascript-library). Add a book, mark it as read or unread, or remove it from the shelf.
 
+## Visual walkthrough
+
+Click **New Book**. A valid entry adds a card, and an empty Author field keeps the dialog open. [Open the project walkthrough](https://github.com/Gregwrightbjj/Full_Stack/blob/main/PROJECT_CHEAT_SHEETS/odin-library.md)
+
 ## How it works
 
 1. **New Book** opens an HTML dialog. The browser checks the required fields and the positive whole-number page count.
