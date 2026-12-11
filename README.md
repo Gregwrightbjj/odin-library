@@ -4,6 +4,10 @@ A browser bookshelf built for [The Odin Project’s Library assignment](https://
 
 ## Visual walkthrough
 
+![Library shelf with two book cards and a New Book button](docs/screenshots/library-browser.png)
+
+**How to read it.** The count tells you how many books are on the shelf. The buttons on each card apply to that book.
+
 Click **New Book**. A valid entry adds a card, and an empty Author field keeps the dialog open. [Open the project walkthrough](https://github.com/Gregwrightbjj/Full_Stack/blob/main/PROJECT_CHEAT_SHEETS/odin-library.md)
 
 ## How it works
