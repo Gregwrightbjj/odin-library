@@ -1,4 +1,4 @@
-# Odin Library
+# Project 08 · Odin Library
 
 A browser bookshelf built for [The Odin Project’s Library assignment](https://www.theodinproject.com/lessons/node-path-javascript-library). Add a book, mark it as read or unread, or remove it from the shelf.
 
