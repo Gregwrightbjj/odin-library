@@ -1,6 +1,6 @@
 # Project 08 · Odin Library
 
-A browser bookshelf built for [The Odin Project’s Library assignment](https://www.theodinproject.com/lessons/node-path-javascript-library). Add a book, mark it as read or unread, or remove it from the shelf.
+A browser bookshelf built for [The Odin Project’s Library assignment](https://www.theodinproject.com/lessons/node-path-javascript-library). Add a book, mark it as read or unread, or remove it. JavaScript keeps each book’s details in a list and uses that list to draw the cards, so the page shows what is on your shelf.
 
 ## Visual walkthrough
 
