@@ -28,6 +28,8 @@ In WSL, from the folder that contains this project’s `index.html`, run the fol
 python3 -m http.server 8000
 ```
 
+**What these commands do.** Python serves the files in the current folder on localhost port 8000 while the terminal process runs.
+
 Keep that terminal open and visit [localhost:8000](http://localhost:8000/). Press **Ctrl+C** in the terminal to stop the server. Refreshing resets the shelf to its sample books.
 
 Expect the sample books and a **New Book** button. Click it, enter a title, author, and positive page count, and submit. You should see one new card. If you refresh and the new card disappears, the shelf has reset its in-memory list. In-memory means JavaScript holds the list for the current page session.
@@ -55,6 +57,8 @@ Add two books called **Dune**, one marked read and the other unread. Toggle the 
 | `style.css` | Styles the layout, card grid, and form. |
 
 **What you just did.** You showed that the Library tells books apart by ID. Removing one of two books with the same title leaves the other card in place. That’s why each book gets a separate ID when you add it.
+
+**Follow one example.** Submit **Dune** with **412** pages and a blank Author. JavaScript finds the missing value and gives the browser the words **Enter an author name.** The browser draws the popup. The handler stops before adding a book, so the number of cards stays the same. Fill Author and submit again to see the shelf count increase by one.
 
 ## If you get stuck
 
