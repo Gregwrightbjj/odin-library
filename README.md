@@ -68,3 +68,7 @@ Add two books called **Dune**, one marked read and the other unread. Toggle the 
 | Author is filled, but Pages is `0` and the dialog stays open. | The page count failed the minimum rule. | Look at the **Pages** field and check that it has `min="1"`. Try `412` to confirm the rest of the form can pass. |
 
 **How to read it.** Keep the title and page count the same while testing one field at a time. Watch the Author box and the shelf count.
+
+## What you just did
+
+You separated book records from the cards that show them. Two books can both be called **Dune**, but each has its own ID, so removing one leaves the other. Submitting with Author blank leaves the shelf count alone and shows the custom message you gave the form.
